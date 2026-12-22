@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Vijay Kumar — Senior QA Engineer, SDET, Playwright Automation Lead">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#09131F"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="18%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="88%" cy="82%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="72%" cy="12%" r="35%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <linearGradient id="termGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0A0F1A"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="320" rx="18"/>
+    </clipPath>
+    <style>
+      .pulse { animation: pulse 2.2s ease-in-out infinite; transform-origin: 72px 60px; }
+      .line1 { opacity: 0; animation: appear 8s infinite; animation-delay: 0.2s; }
+      .line2 { opacity: 0; animation: appear 8s infinite; animation-delay: 1.0s; }
+      .line3 { opacity: 0; animation: appear 8s infinite; animation-delay: 1.8s; }
+      .line4 { opacity: 0; animation: appear 8s infinite; animation-delay: 2.6s; }
+      .line5 { opacity: 0; animation: appear 8s infinite; animation-delay: 3.4s; }
+      .line6 { opacity: 0; animation: appear 8s infinite; animation-delay: 4.1s; }
+      .cursor { animation: blink 1s step-end infinite; }
+      .barFill { animation: fillBar 8s ease-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; transform: scale(1); }
+        50% { opacity: 0.45; transform: scale(1.35); }
+      }
+      @keyframes appear {
+        0%, 5% { opacity: 0; }
+        12%, 90% { opacity: 1; }
+        98%, 100% { opacity: 0; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes fillBar {
+        0% { width: 0px; }
+        52%, 90% { width: 392px; }
+        100% { width: 0px; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#dots)"/>
+    <rect width="1200" height="320" fill="url(#glowBlue)"/>
+    <rect width="1200" height="320" fill="url(#glowCyan)"/>
+    <rect width="1200" height="320" fill="url(#glowGreen)"/>
+
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="1200" height="4" fill="url(#accentLine)"/>
+
+    <!-- Status pill -->
+    <rect x="56" y="46" width="292" height="28" rx="14" fill="#0F2922" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+    <circle class="pulse" cx="72" cy="60" r="4.5" fill="#34D399"/>
+    <text x="86" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.9" fill="#6EE7B7">AVAILABLE IMMEDIATELY · REMOTE</text>
+
+    <!-- Main Identity -->
+    <text x="56" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1" fill="#F8FAFC">Vijay Kumar</text>
+
+    <text x="56" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#60A5FA">Senior QA Engineer · SDET · Playwright Automation Lead</text>
+
+    <text x="56" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">Building resilient Playwright, API &amp; CI/CD test frameworks that accelerate</text>
+    <text x="56" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#94A3B8">releases — cutting execution time by 60% across web &amp; Android suites.</text>
+
+    <!-- Bottom capability chips -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">
+      <rect x="56" y="254" width="154" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="72" cy="269" r="3.5" fill="#38BDF8"/>
+      <text x="84" y="273" fill="#E2E8F0">Playwright · JS / TS</text>
+
+      <rect x="220" y="254" width="152" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="236" cy="269" r="3.5" fill="#34D399"/>
+      <text x="248" y="273" fill="#E2E8F0">Web · Android · API</text>
+
+      <rect x="382" y="254" width="142" height="30" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+      <circle cx="398" cy="269" r="3.5" fill="#818CF8"/>
+      <text x="410" y="273" fill="#E2E8F0">Mohali, India</text>
+    </g>
+
+    <!-- Right-side Animated Playwright Terminal -->
+    <g transform="translate(702, 42)">
+      <rect width="444" height="238" rx="12" fill="url(#termGrad)" stroke="#30363D" stroke-width="1.2"/>
+      <!-- Header bar -->
+      <path d="M 12 0 H 432 A 12 12 0 0 1 444 12 V 34 H 0 V 12 A 12 12 0 0 1 12 0 Z" fill="#161B22"/>
+      <line x1="0" y1="34" x2="444" y2="34" stroke="#30363D" stroke-width="1"/>
+      <circle cx="20" cy="17" r="5" fill="#FF5F56"/>
+      <circle cx="36" cy="17" r="5" fill="#FFBD2E"/>
+      <circle cx="52" cy="17" r="5" fill="#27C93F"/>
+      <text x="222" y="21" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#8B949E">playwright-ci.yml — test runner</text>
+
+      <!-- Terminal lines -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.2">
+        <text x="22" y="62" fill="#64748B">$</text>
+        <text x="36" y="62" fill="#E2E8F0">npx playwright test --workers=4</text>
+        <rect class="cursor" x="268" y="51" width="7" height="13" fill="#38BDF8"/>
+
+        <g class="line1">
+          <text x="22" y="92" fill="#34D399">✓</text>
+          <text x="42" y="92" fill="#CBD5E1">auth/login.spec.ts</text>
+          <text x="418" y="92" text-anchor="end" fill="#64748B">1.2s</text>
+        </g>
+        <g class="line2">
+          <text x="22" y="116" fill="#34D399">✓</text>
+          <text x="42" y="116" fill="#CBD5E1">checkout/cart-flow.spec.ts</text>
+          <text x="418" y="116" text-anchor="end" fill="#64748B">2.4s</text>
+        </g>
+        <g class="line3">
+          <text x="22" y="140" fill="#34D399">✓</text>
+          <text x="42" y="140" fill="#CBD5E1">api/orders-contract.spec.ts</text>
+          <text x="418" y="140" text-anchor="end" fill="#64748B">0.8s</text>
+        </g>
+        <g class="line4">
+          <text x="22" y="164" fill="#34D399">✓</text>
+          <text x="42" y="164" fill="#CBD5E1">mobile/android-regression.ts</text>
+          <text x="418" y="164" text-anchor="end" fill="#64748B">1.9s</text>
+        </g>
+
+        <line x1="22" y1="181" x2="422" y2="181" stroke="#1E293B" stroke-width="1"/>
+
+        <g class="line5">
+          <text x="22" y="202" font-weight="700" fill="#34D399">4 passed</text>
+          <text x="90" y="202" fill="#94A3B8">(6.3s)</text>
+          <text x="418" y="202" text-anchor="end" font-weight="700" fill="#60A5FA">−60% CI runtime</text>
+        </g>
+      </g>
+
+      <!-- Progress bar -->
+      <rect x="26" y="216" width="392" height="6" rx="3" fill="#1E293B"/>
+      <rect class="barFill" x="26" y="216" width="392" height="6" rx="3" fill="url(#accentLine)"/>
+    </g>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" fill="none" stroke="#30363D" stroke-width="1.5"/>
+</svg>

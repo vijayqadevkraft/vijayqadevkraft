@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="QA Test Automation Strategy Pyramid and Quality Gates">
+  <defs>
+    <linearGradient id="pyrTopL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="pyrMidL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="pyrBotL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16A34A"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="234.5" rx="14" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1.2"/>
+
+  <text x="42" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#2563EB">TEST COVERAGE PYRAMID</text>
+
+  <polygon points="240,56 172,102 308,102" fill="url(#pyrTopL)"/>
+  <text x="240" y="90" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">E2E UI</text>
+
+  <polygon points="166,109 314,109 354,154 126,154" fill="url(#pyrMidL)"/>
+  <text x="240" y="136" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">API &amp; Integration Suites</text>
+
+  <polygon points="120,161 360,161 404,208 76,208" fill="url(#pyrBotL)"/>
+  <text x="240" y="189" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Functional · Regression · UAT</text>
+
+  <line x1="454" y1="26" x2="454" y2="210" stroke="#D0D7DE" stroke-width="1"/>
+
+  <text x="488" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="0.8" fill="#15803D">CORE QUALITY GATES &amp; PRACTICES</text>
+
+  <g transform="translate(488, 54)">
+    <rect width="322" height="70" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="24" cy="26" r="5" fill="#2563EB"/>
+    <text x="38" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">POM &amp; Reusable Fixtures</text>
+    <text x="38" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Maintainable Playwright JS/TS architecture</text>
+  </g>
+
+  <g transform="translate(836, 54)">
+    <rect width="322" height="70" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="24" cy="26" r="5" fill="#16A34A"/>
+    <text x="38" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">CI/CD Parallel Execution</text>
+    <text x="38" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">GitHub Actions triggers · 60% faster runs</text>
+  </g>
+
+  <g transform="translate(488, 138)">
+    <rect width="322" height="70" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="24" cy="26" r="5" fill="#4F46E5"/>
+    <text x="38" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Cross-Device &amp; Mobile QA</text>
+    <text x="38" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Web &amp; Android validation via BrowserStack</text>
+  </g>
+
+  <g transform="translate(836, 138)">
+    <rect width="322" height="70" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+    <circle cx="24" cy="26" r="5" fill="#D97706"/>
+    <text x="38" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">AI-Assisted QA &amp; Triage</text>
+    <text x="38" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Prompt-driven test design · JIRA feedback</text>
+  </g>
+</svg>

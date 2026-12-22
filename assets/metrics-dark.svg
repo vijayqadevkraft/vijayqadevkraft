@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="Career impact metrics: 5+ years QA experience, 60% faster test execution, 5 QA engineers led, Immediate remote availability">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <g transform="translate(0, 6)">
+    <rect width="282" height="116" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="20" y="0" width="242" height="4" rx="2" fill="url(#g1)"/>
+    <rect x="22" y="28" width="42" height="42" rx="10" fill="#172554"/>
+    <circle cx="43" cy="49" r="10" fill="none" stroke="#60A5FA" stroke-width="2.2"/>
+    <path d="M43 43 V49 L47 52" fill="none" stroke="#60A5FA" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="80" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F0F6FC">5+ Years</text>
+    <text x="80" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C9D1D9">QA &amp; Test Automation</text>
+    <text x="80" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Web · Android · API · UAT</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(306, 6)">
+    <rect width="282" height="116" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="20" y="0" width="242" height="4" rx="2" fill="url(#g2)"/>
+    <rect x="22" y="28" width="42" height="42" rx="10" fill="#064E3B"/>
+    <path d="M45 38 L35 51 H42 L40 60 L51 47 H44 Z" fill="#34D399"/>
+    <text x="80" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F0F6FC">60% Faster</text>
+    <text x="80" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C9D1D9">Test Execution Time</text>
+    <text x="80" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Playwright JS/TS in CI/CD</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(612, 6)">
+    <rect width="282" height="116" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="20" y="0" width="242" height="4" rx="2" fill="url(#g3)"/>
+    <rect x="22" y="28" width="42" height="42" rx="10" fill="#1E1B4B"/>
+    <circle cx="39" cy="45" r="4.5" fill="none" stroke="#A5B4FC" stroke-width="2"/>
+    <path d="M31 58 C31 53.5 34.5 51.5 39 51.5 C43.5 51.5 47 53.5 47 58" fill="none" stroke="#A5B4FC" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="49" cy="46" r="3.5" fill="none" stroke="#818CF8" stroke-width="1.8"/>
+    <path d="M48 52 C51.5 52 54.5 54 55 57.5" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="80" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F0F6FC">5 Engineers</text>
+    <text x="80" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C9D1D9">QA Team Leadership</text>
+    <text x="80" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Mentoring &amp; Defect Triage</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(918, 6)">
+    <rect width="282" height="116" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1.2"/>
+    <rect x="20" y="0" width="242" height="4" rx="2" fill="url(#g4)"/>
+    <rect x="22" y="28" width="42" height="42" rx="10" fill="#052E16"/>
+    <circle cx="43" cy="49" r="10" fill="none" stroke="#4ADE80" stroke-width="2.2"/>
+    <path d="M38.5 49.5 L42 53 L48.5 45.5" fill="none" stroke="#4ADE80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="80" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#F0F6FC">Immediate</text>
+    <text x="80" y="73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C9D1D9">Remote / WFH Ready</text>
+    <text x="80" y="93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Senior QA · SDET · Lead</text>
+  </g>
+</svg>
