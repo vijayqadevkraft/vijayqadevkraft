@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="206" viewBox="0 0 1200 206" role="img" aria-label="End-to-End QA Automation Pipeline: Requirements and Specs, AI-Assisted Test Design, Playwright and API Suites, CI/CD and BrowserStack, Reports and JIRA Triage, UAT and Release Sign-Off">
+  <defs>
+    <linearGradient id="pGateBgL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="100%" stop-color="#DCFCE7"/>
+    </linearGradient>
+    <style>
+      .flow {
+        stroke-dasharray: 5 5;
+        animation: dash 1.2s linear infinite;
+      }
+      .pulseDot {
+        animation: dotPulse 2.4s ease-in-out infinite;
+      }
+      .fb {
+        stroke-dasharray: 6 6;
+        animation: dashRev 2.6s linear infinite;
+      }
+      @keyframes dash {
+        to { stroke-dashoffset: -20; }
+      }
+      @keyframes dashRev {
+        to { stroke-dashoffset: 24; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="0.75" y="0.75" width="1198.5" height="204.5" rx="14" fill="#F8FAFC" stroke="#D0D7DE" stroke-width="1.2"/>
+
+  <!-- Top header row -->
+  <text x="30" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.9" fill="#2563EB">END-TO-END QA AUTOMATION PIPELINE</text>
+  <rect x="930" y="18" width="240" height="24" rx="12" fill="#ECFDF5" stroke="#16A34A" stroke-opacity="0.4" stroke-width="1"/>
+  <circle class="pulseDot" cx="946" cy="30" r="3.5" fill="#16A34A"/>
+  <text x="957" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#15803D">Continuous Quality Feedback Loop</text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(30, 56)">
+    <rect width="165" height="106" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="16" y="0" width="133" height="3.5" rx="1.75" fill="#0284C7"/>
+    <rect x="14" y="16" width="28" height="19" rx="5" fill="#E0F2FE"/>
+    <text x="28" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#0284C7">01</text>
+    <path d="M137 16 h9 l4 4 v12 a1.5 1.5 0 0 1 -1.5 1.5 h-11.5 a1.5 1.5 0 0 1 -1.5 -1.5 v-14.5 a1.5 1.5 0 0 1 1.5 -1.5 z" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+    <line x1="140" y1="24" x2="147" y2="24" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/>
+    <line x1="140" y1="28" x2="147" y2="28" stroke="#2563EB" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="14" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Requirements</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">&amp; Test Specs</text>
+    <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">User Stories · TRD</text>
+  </g>
+
+  <line class="flow" x1="196" y1="109" x2="217" y2="109" stroke="#0284C7" stroke-width="2"/>
+  <path d="M216 104 L224 109 L216 114" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(225, 56)">
+    <rect width="165" height="106" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="16" y="0" width="133" height="3.5" rx="1.75" fill="#4F46E5"/>
+    <rect x="14" y="16" width="28" height="19" rx="5" fill="#E0E7FF"/>
+    <text x="28" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#4F46E5">02</text>
+    <path d="M144 16 l2 5.5 l5.5 2 l-5.5 2 l-2 5.5 l-2 -5.5 l-5.5 -2 l5.5 -2 z" fill="none" stroke="#4F46E5" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="14" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">AI-Assisted</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Test Design</text>
+    <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Prompt Engineering</text>
+  </g>
+
+  <line class="flow" x1="391" y1="109" x2="412" y2="109" stroke="#4F46E5" stroke-width="2"/>
+  <path d="M411 104 L419 109 L411 114" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(420, 56)">
+    <rect width="165" height="106" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="16" y="0" width="133" height="3.5" rx="1.75" fill="#2563EB"/>
+    <rect x="14" y="16" width="28" height="19" rx="5" fill="#DBEAFE"/>
+    <text x="28" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB">03</text>
+    <path d="M140 20 l-4.5 4.5 l4.5 4.5 M147 20 l4.5 4.5 l-4.5 4.5" fill="none" stroke="#2563EB" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="14" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Playwright</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">&amp; API Suites</text>
+    <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">JS/TS · POM Pattern</text>
+  </g>
+
+  <line class="flow" x1="586" y1="109" x2="607" y2="109" stroke="#2563EB" stroke-width="2"/>
+  <path d="M606 104 L614 109 L606 114" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(615, 56)">
+    <rect width="165" height="106" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="16" y="0" width="133" height="3.5" rx="1.75" fill="#0284C7"/>
+    <rect x="14" y="16" width="28" height="19" rx="5" fill="#E0F2FE"/>
+    <text x="28" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#0284C7">04</text>
+    <path d="M145 16 l-7 9.5 h5 l-1.5 7 l7.5 -9.5 h-5 z" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="14" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">CI/CD &amp;</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">BrowserStack</text>
+    <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Parallel Execution</text>
+  </g>
+
+  <line class="flow" x1="781" y1="109" x2="802" y2="109" stroke="#0284C7" stroke-width="2"/>
+  <path d="M801 104 L809 109 L801 114" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 5 -->
+  <g transform="translate(810, 56)">
+    <rect width="165" height="106" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+    <rect x="16" y="0" width="133" height="3.5" rx="1.75" fill="#D97706"/>
+    <rect x="14" y="16" width="28" height="19" rx="5" fill="#FEF3C7"/>
+    <text x="28" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#B45309">05</text>
+    <rect x="137" y="25" width="3" height="6" rx="1" fill="#D97706"/>
+    <rect x="142.5" y="21" width="3" height="10" rx="1" fill="#D97706"/>
+    <rect x="148" y="17" width="3" height="14" rx="1" fill="#D97706"/>
+    <text x="14" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Reports &amp;</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">JIRA Triage</text>
+    <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#64748B">Logs · Defect Loops</text>
+  </g>
+
+  <line class="flow" x1="976" y1="109" x2="997" y2="109" stroke="#16A34A" stroke-width="2"/>
+  <path d="M996 104 L1004 109 L996 114" fill="none" stroke="#16A34A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Stage 6 (Release Quality Gate) -->
+  <g transform="translate(1005, 56)">
+    <rect width="165" height="106" rx="12" fill="url(#pGateBgL)" stroke="#16A34A" stroke-opacity="0.6" stroke-width="1.4"/>
+    <rect x="16" y="0" width="133" height="3.5" rx="1.75" fill="#16A34A"/>
+    <rect x="14" y="16" width="28" height="19" rx="5" fill="#DCFCE7"/>
+    <text x="28" y="29.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#15803D">06</text>
+    <circle cx="144" cy="24.5" r="8" fill="none" stroke="#15803D" stroke-width="1.6"/>
+    <path d="M140.5 24.5 l2.5 2.5 l4.5 -5" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="14" y="57" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#052E16">UAT &amp; Release</text>
+    <text x="14" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#15803D">Sign-Off</text>
+    <text x="14" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#166534">Verified · Ready</text>
+  </g>
+
+  <!-- Feedback return arc -->
+  <path class="fb" d="M 892 163 V 181 Q 892 187 886 187 H 314 Q 308 187 308 181 V 167" fill="none" stroke="#94A3B8" stroke-width="1.4"/>
+  <path d="M304 170 L308 163 L312 170" fill="none" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="488" y="177" width="224" height="18" rx="9" fill="#F8FAFC"/>
+  <text x="600" y="189.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#64748B">Regression &amp; Defect Feedback Loop</text>
+</svg>

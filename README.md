@@ -126,21 +126,11 @@
 
 ## ⚙️ QA Automation Pipeline
 
-<sub>Interactive diagram — click to zoom or pan on GitHub.</sub>
-
-```mermaid
-flowchart LR
-    A["Requirements & Specs"] --> B["AI-Assisted Test Design"]
-    B --> C["Playwright JS/TS & API"]
-    C --> D["CI/CD + BrowserStack"]
-    D --> E["Reports & JIRA Triage"]
-    E --> F["UAT & Release Sign-Off"]
-
-    classDef stage fill:#1e3a8a,stroke:#3b82f6,stroke-width:1.5px,color:#f8fafc
-    classDef gate fill:#065f46,stroke:#10b981,stroke-width:1.5px,color:#f8fafc
-    class A,B,C,D,E stage
-    class F gate
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg" />
+  <img alt="End-to-End QA Automation Pipeline" src="./assets/pipeline-light.svg" width="100%" />
+</picture>
 
 <br />
 
