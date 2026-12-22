@@ -22,20 +22,20 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijay-007)
 [![Email](https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vijaychuhan007@gmail.com)
-[![Immediate Joiner](https://img.shields.io/badge/Availability-Immediate_Joiner-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white)](#connect-with-me)
+[![Immediate Joiner](https://img.shields.io/badge/Availability-Immediate_Joiner-16A34A?style=for-the-badge&logo=checkmarx&logoColor=white)](#connect)
 [![Profile Views](https://komarev.com/ghpvc/?username=vijayqadevkraft&label=PROFILE+VIEWS&color=2563EB&style=for-the-badge)](https://github.com/vijayqadevkraft)
 
 <br />
 
 <sub>
-<a href="#-about-me"><b>About</b></a> &nbsp;·&nbsp;
-<a href="#%EF%B8%8F-tech-stack--toolkit"><b>Tech Stack</b></a> &nbsp;·&nbsp;
-<a href="#-qa-automation-pipeline"><b>QA Pipeline</b></a> &nbsp;·&nbsp;
-<a href="#-featured-projects"><b>Projects</b></a> &nbsp;·&nbsp;
-<a href="#-github-analytics"><b>Analytics</b></a> &nbsp;·&nbsp;
-<a href="#-experience--education"><b>Experience</b></a> &nbsp;·&nbsp;
-<a href="#-recruiter-quick-scan"><b>FAQ</b></a> &nbsp;·&nbsp;
-<a href="#connect-with-me"><b>Connect</b></a>
+<a href="#about"><b>About</b></a> &nbsp;·&nbsp;
+<a href="#tech-stack"><b>Tech Stack</b></a> &nbsp;·&nbsp;
+<a href="#qa-pipeline"><b>QA Pipeline</b></a> &nbsp;·&nbsp;
+<a href="#projects"><b>Projects</b></a> &nbsp;·&nbsp;
+<a href="#analytics"><b>Analytics</b></a> &nbsp;·&nbsp;
+<a href="#experience"><b>Experience</b></a> &nbsp;·&nbsp;
+<a href="#faq"><b>FAQ</b></a> &nbsp;·&nbsp;
+<a href="#connect"><b>Connect</b></a>
 </sub>
 
 <br /><br />
@@ -53,6 +53,8 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
+
+<a id="about"></a>
 
 ## 👨‍💻 About Me
 
@@ -91,14 +93,16 @@
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
+<a id="tech-stack"></a>
+
 ## 🛠️ Tech Stack & Toolkit
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,java,selenium,postman,githubactions,git,github,nodejs,sqlite,python&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,java,selenium,postman,githubactions,git,github,nodejs,sqlite,python&theme=light" />
-  <img alt="Core tools and languages" src="https://skillicons.dev/icons?i=js,ts,java,selenium,postman,githubactions,git,github,nodejs,sqlite,python&theme=light" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Cselenium%2Cpostman%2Cgithubactions%2Cgit%2Cgithub%2Cnodejs%2Csqlite%2Cpython&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Cselenium%2Cpostman%2Cgithubactions%2Cgit%2Cgithub%2Cnodejs%2Csqlite%2Cpython&theme=light" />
+  <img alt="Core tools and languages" src="https://skillicons.dev/icons?i=js%2Cts%2Cjava%2Cselenium%2Cpostman%2Cgithubactions%2Cgit%2Cgithub%2Cnodejs%2Csqlite%2Cpython&theme=light" />
 </picture>
 
 </div>
@@ -118,6 +122,8 @@
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
+<a id="qa-pipeline"></a>
+
 ## ⚙️ QA Automation Pipeline
 
 <sub>Interactive diagram — click to zoom or pan on GitHub.</sub>
@@ -136,6 +142,8 @@ flowchart LR
     class F gate
 ```
 
+<br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/pyramid-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/pyramid-light.svg" />
@@ -148,9 +156,11 @@ flowchart LR
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
+<a id="projects"></a>
+
 ## 🚀 Featured Projects
 
-<sub>Click any <b>▸ Inspect architecture &amp; highlights</b> drawer below to expand project details.</sub>
+<sub>Click any <b>Inspect architecture &amp; highlights</b> drawer below to expand project details.</sub>
 
 <table>
 <tr>
@@ -164,7 +174,7 @@ flowchart LR
 </p>
 <p>Comprehensive E-Commerce Playwright test framework combining UI workflows, API validation, and CI/CD execution.</p>
 <details>
-  <summary><b>▸ Inspect architecture &amp; highlights</b></summary>
+  <summary><b>Inspect architecture &amp; highlights</b></summary>
   <ul>
     <li>Covers authentication, product search, shopping cart, and checkout flows.</li>
     <li>Combines end-to-end UI scenarios with API testing checks.</li>
@@ -187,7 +197,7 @@ flowchart LR
 </p>
 <p>Structured Playwright automation framework built with the Page Object Model (POM) pattern and CI/CD integration.</p>
 <details>
-  <summary><b>▸ Inspect architecture &amp; highlights</b></summary>
+  <summary><b>Inspect architecture &amp; highlights</b></summary>
   <ul>
     <li>Clean Page Object Model separation for maintainable selectors and assertions.</li>
     <li>Comprehensive automated test coverage across Google Search flows.</li>
@@ -212,7 +222,7 @@ flowchart LR
 </p>
 <p>Customized local MCP job-search dashboard featuring a clean white/blue UI, FTS5 search, ATS query builder, and LaTeX PDFs.</p>
 <details>
-  <summary><b>▸ Inspect architecture &amp; highlights</b></summary>
+  <summary><b>Inspect architecture &amp; highlights</b></summary>
   <ul>
     <li>Added SQLite covering index and FTS5 filters plus response caching for fast search.</li>
     <li>Built Google ATS Search panel, Job Sources status view, and guided 5-step UI roadmap.</li>
@@ -235,7 +245,7 @@ flowchart LR
 </p>
 <p>Featured Playwright starter and demonstration project referenced on my CV for quick hands-on review.</p>
 <details>
-  <summary><b>▸ Inspect architecture &amp; highlights</b></summary>
+  <summary><b>Inspect architecture &amp; highlights</b></summary>
   <ul>
     <li>Minimal, easy-to-run Playwright automation setup showcasing clean spec structure.</li>
     <li>Direct code sample linked in my Senior QA resume.</li>
@@ -258,7 +268,7 @@ flowchart LR
 </p>
 <p>AI-powered job search and career management platform unifying discovery, resume tailoring, tracking, and interview prep.</p>
 <details>
-  <summary><b>▸ Inspect architecture &amp; highlights</b></summary>
+  <summary><b>Inspect architecture &amp; highlights</b></summary>
   <ul>
     <li>Unifies job discovery, tailoring workflows, application tracking, and follow-ups.</li>
     <li>Includes Gemini/Firebase integration config and structured security rules.</li>
@@ -279,7 +289,7 @@ flowchart LR
 </p>
 <p>AI-assisted job discovery, ranking, and application workflow companion powering my automated search workspace.</p>
 <details>
-  <summary><b>▸ Inspect architecture &amp; highlights</b></summary>
+  <summary><b>Inspect architecture &amp; highlights</b></summary>
   <ul>
     <li>Same platform family as <code>jobops</code>, tailored for local workspace workflows.</li>
     <li>Streamlines CV tailoring, ranking criteria, and structured interview preparation.</li>
@@ -299,6 +309,8 @@ flowchart LR
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
+
+<a id="analytics"></a>
 
 ## 📊 GitHub Analytics
 
@@ -339,6 +351,8 @@ flowchart LR
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
+
+<a id="experience"></a>
 
 ## 💼 Experience & Education
 
@@ -386,6 +400,8 @@ flowchart LR
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
+<a id="faq"></a>
+
 ## 💡 Recruiter Quick-Scan
 
 <details>
@@ -415,16 +431,20 @@ I bring 5 years of full-lifecycle QA experience across web, Android, API, and UA
   <img alt="" src="./assets/divider-light.svg" width="100%" />
 </picture>
 
-<a id="connect-with-me"></a>
+<a id="connect"></a>
 
 ## 📫 Connect With Me
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vijay--007-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vijay-007)
-[![Gmail](https://img.shields.io/badge/Email-vijaychuhan007%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vijaychuhan007@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vijaychuhan007@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-%2B91_76961_22634-16A34A?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+917696122634)
-[![GitHub](https://img.shields.io/badge/GitHub-vijayqadevkraft-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vijayqadevkraft)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vijayqadevkraft)
+
+<br />
+
+<sub><b>Direct Email:</b> <a href="mailto:vijaychuhan007@gmail.com">vijaychuhan007@gmail.com</a> &nbsp;·&nbsp; <b>Location:</b> Mohali, Punjab, India (Remote / WFH) &nbsp;·&nbsp; <b>Notice:</b> Immediate Joiner</sub>
 
 <br /><br />
 
